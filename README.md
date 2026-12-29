@@ -1,10 +1,9 @@
-# zippto-night-owl-analysis
 # Zippto Night Owl — Night-Shift Feasibility & Experiment Analysis
 
 Data analysis, unit economics evaluation, and interactive executive dashboard for **Zippto's** night-shift operations (`00:00–04:00`) and free-delivery A/B experiment across Bengaluru, Mumbai, Gurugram, and Hyderabad.
 
 ## Live Deliverables
-* **Interactive Dashboard (Looker Studio):**https://datastudio.google.com/reporting/f64d8968-d8c5-4d31-800a-311e691a20ab
+* **Interactive Dashboard (Looker Studio):https://datastudio.google.com/reporting/f64d8968-d8c5-4d31-800a-311e691a20ab
 * **Final Report & CFO Memo (Google Doc):** https://docs.google.com/document/d/1oVOk49dmReRKk5YRllO4kQMHXqTXV8lhvmlcHAOESVo/edit?usp=sharing
 
 ## Repository Contents
